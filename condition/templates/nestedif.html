@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <center>
+        <h1>nestedif</h1>
+        {% if %}
+            {% if age > 10 %}
+                <h1>{{name}} is a kid</h1>
+            {% else %}
+                <h1>{{name}} is a teenager</h1>
+            {% endif %}
+        {% else %}
+            {% if age < 10 %}
+                <h1>{{name}} is a toddler</h1>
+            {% else %}
+                <h1>{{name}} is a adult</h1>
+            {% endif %}
+        {% endif %}
+    </center>
+</body>
+</html>
